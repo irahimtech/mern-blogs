@@ -1,6 +1,6 @@
 # Mern-Blogs - Premium Full-Stack MERN Blogging Platform with Gemini AI
 
-QuickBlog is an advanced, production-ready full-stack blogging ecosystem built using the MERN architecture stack. It features a highly interactive fluid interface for users alongside an administrative dashboard built for absolute control over layout streaming, user-generated comments moderation pipelines, and fully integrated Google Gemini AI engine automation features.
+bloging is an advanced, production-ready full-stack blogging ecosystem built using the MERN architecture stack. It features a highly interactive fluid interface for users alongside an administrative dashboard built for absolute control over layout streaming, user-generated comments moderation pipelines, and fully integrated Google Gemini AI engine automation features.
 
 🚀 **Live Deployment URL:** https://mern-blogs-mu.vercel.app/
 
@@ -81,9 +81,9 @@ cd digicrafttech-login-form/server
 Create a new file named `.env` inside the `/server` folder directory and fill out the exact connection credentials mapping your live keys:
 ```env
 PORT=4000
-MONGO_URI=mongodb+srv://your_user:<password>@cluster0.your_id.mongodb.net/quickblog
+MONGO_URI=mongodb+srv://your_user:<password>@cluster0.your_id.mongodb.net/bloging
 JWT_SECRET=your_ultra_secure_alphanumeric_jwt_signing_string_key
-ADMIN_EMAIL=admin@quickblog.tech
+ADMIN_EMAIL=info@irahimtech.com
 ADMIN_PASSWORD=your_secure_admin_password_hash
 IMAGEKIT_PUBLIC_KEY=your_imagekit_public_api_string
 IMAGEKIT_PRIVATE_KEY=your_imagekit_private_api_string
